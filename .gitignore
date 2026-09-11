@@ -1,0 +1,10 @@
+data/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.cache/
+results/*.csv
+results/*.txt
