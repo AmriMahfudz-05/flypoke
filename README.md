@@ -133,6 +133,33 @@ Transmitter signs come from the per-neuron `top_nt` prediction in the
 annotation table. The model uses release 783; Shiu et al. used release 630,
 so root ids and exact rates differ slightly.
 
+## flyview — 3D TUI
+
+`flyview/` is a Rust terminal viewer that runs the whole-brain LIF simulation
+live inside a voxel chunk world: the fly flies autonomously, gets hungry and
+searches for food, a frog hunts it, and both brains are shown as live spike
+activity with MN9 / DA / OA traces.
+
+```bash
+cd flyview
+cargo run --release
+```
+
+Features:
+
+* **Otak lalat / otak katak** — live 139k-neuron LIF panels driven by the
+  FlyWire connectome, with spiking counts and sensory input (visual L/R, DA, OA).
+* **Dunia chunk** — 3rd-person voxel grassland (Minecraft-like) with trees,
+  food, the fly, and a hunting frog.
+* **Mushroom-body learning** — three-factor dopamine plasticity on KC→MBON:
+  reward PAM for feeding, punishment PPL1 when eaten. Fear of the frog is
+  learned from previous deaths, and synaptic memory persists across respawns.
+* **Charts & status** — activity graphs (`spk/MN9/DA/OA`), energy / hunger
+  bars, synapse state (makan / ancaman / buru / sergap).
+* Controls: `v` POV (3rd/fly/frog), `c` follow camera, `e` export CSV,
+  `f` frog, `g`/`G` add/remove food, `[`/`]` food count, `z`/`x` zoom,
+  `p` pause, `q` quit. `--selftest` runs a headless check.
+
 ## Data
 
 * Dorkenwald et al. 2024, *Nature* 634:124-138. Neuronal wiring diagram of an adult brain.
