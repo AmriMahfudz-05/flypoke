@@ -1,0 +1,14 @@
+[package]
+name = "flyview"
+version = "0.1.0"
+edition = "2021"
+description = "TUI 3D: otak lalat FlyWire v783 live + dunia chunk voxel (braille / grafik kitty 32-bit)"
+
+[dependencies]
+crossterm = "0.29"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+flate2 = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1

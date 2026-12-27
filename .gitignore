@@ -8,3 +8,4 @@ build/
 .cache/
 results/*.csv
 results/*.txt
+flyview/target/

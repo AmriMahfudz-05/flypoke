@@ -134,7 +134,7 @@ def feeding(trials: int = 5, rate: float = 150.0, min_syn: int = 5, seed: int = 
     and reports the firing rate of the ingestion motor neurons (MN9 and kin).
     """
     net = _net(min_syn)
-    sugar = net.select("cell_sub_class=sugar/water")
+    sugar = net.select("cell_sub_class=sugar|water")
     bitter = net.select("cell_sub_class=bitter")
     mn = net.select("cell_sub_class=ingestion_motor_neuron")
     mn9 = net.index_of([720575940660219265, 720575940618238523])  # MN9 right/left (CB0701)
