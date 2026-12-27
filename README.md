@@ -145,6 +145,12 @@ cd flyview
 cargo run --release
 ```
 
+![flyview UI — otak lalat, otak katak, dunia chunk, grafik, dan status bar](docs/flyview-ui.png)
+
+| Otak lalat & katak | Dunia chunk |
+|---|---|
+| ![live LIF brain panels](docs/flyview-brain.png) | ![voxel world](docs/flyview-world.png) |
+
 Features:
 
 * **Otak lalat / otak katak** — live 139k-neuron LIF panels driven by the
